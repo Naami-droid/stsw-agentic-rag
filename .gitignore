@@ -1,0 +1,22 @@
+# Environment variables
+.env
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+venv/
+virtualenv/
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Project specific data
+chroma_db/
+parent_storage/
+data/
+chat_history.json
+extracted_images/
